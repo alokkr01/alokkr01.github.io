@@ -1,56 +1,89 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: #""
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+<style>
+  .pub-badge {
+    display: inline-flex;
+    font-size: 0.78em;
+    font-weight: 600;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid #dce3ea;
+    margin-bottom: 4px;
+  }
+  .pub-badge .venue { background: #2c3e50; color: #fff; padding: 2px 8px; }
+  .pub-badge .tag   { background: #eef2f6; color: #2c3e50; padding: 2px 8px; }
+  .pub-entry        { margin-bottom: 1.2em; }
+  .pub-title        { font-weight: 600; display: block; margin-top: 2px; }
+  .pub-authors      { color: #555; font-size: 0.94em; display: block; }
+  .pub-links        { font-size: 0.9em; }
+</style>
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+<div id="about"></div>
 
-A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+I am a final-year Ph.D. candidate in theoretical and computational chemistry at the **University of Pennsylvania**. Previously, I received my undergraduate degree from the **Indian Institute of Technology Bombay (IIT Bombay)**.
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+My research focuses on developing electronic-structure theory and dynamics for excited-state processes including charge transfer and photochemistry. Specifically, I am interested in:
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
+* **Beyond Born–Oppenheimer Approximation:** Modeling coupled electron, nuclear, and spin dynamics from first principles in regimes where standard approximations break down.
+* **Quantum Simulation & Information:** Using analog/digital quantum simulators and quantum information metrics to identify where quantum computing can outperform classical chemistry methods.
+* **Physically Grounded AI for Discovery:** Bridging first-principles quantum theory and machine learning by embedding fundamental symmetries, conservation laws, and physical diagnostics so models remain trustworthy in complex chemical regimes.
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+Feel free to reach out via [email](mailto:{{ site.author.email }}) if you are interested in my research or would like to chat.
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+---
 
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+## News {#news}
 
-**Markdown generator**
+* **(September 2026)** Thesis defense: ''Charge Transfer With a Spin''
+* **(September 2026)** Two papers accepted in The Journal of Physical Chemistry
+* **(July 2026)** Poster at Electron Donor Acceptor Interactions GRC in Rhode Island
+* **(June 2026)** Joined as Quantum Applications Intern at QuEra Computing, Boston
+* **(March 2026)** Talk at APS March in Colorado, Denver
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+---
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
+## Publications {#publications}
 
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
+{% if site.author.googlescholar %}
+A full list of publications is available on [Google Scholar]({{ site.author.googlescholar }}).
+{% endif %}
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+<div class="pub-entry">
+  <span class="pub-badge"><span class="venue">J. Phys. Chem. A</span><span class="tag">2026</span></span>
+  <span class="pub-title">Charge Transfer with a Spin. I: A Variational Constrained-CASSCF Framework for Investigating Charge Transfer in the Presence of Spin–Orbit Coupling</span>
+  <span class="pub-authors"><strong>Alok Kumar</strong>, Zhen Tao, Joseph E. Subotnik, and Tian Qiu</span>
+  <span class="pub-links"><a href="https://doi.org/10.1021/acs.jpca.6c05082">[Paper]</a> <a href="https://arxiv.org/abs/2602.07746">[arXiv]</a></span>
+</div>
+
+<div class="pub-entry">
+  <span class="pub-badge"><span class="venue">J. Phys. Chem. A</span><span class="tag">2026</span></span>
+  <span class="pub-title">Charge Transfer with a Spin. II: A Framework for Diabatization Which Localizes Charge and Spin</span>
+  <span class="pub-authors"><strong>Alok Kumar</strong>, Zhen Tao, Zuxin Jin, Joseph E. Subotnik, and Tian Qiu</span>
+  <span class="pub-links"><a href="https://doi.org/10.1021/acs.jpca.6c03595">[Paper]</a> <a href="https://arxiv.org/abs/2602.07750">[arXiv]</a></span>
+</div>
+
+<div class="pub-entry">
+  <span class="pub-badge"><span class="venue">Chem. Sci.</span><span class="tag">2021</span></span>
+  <span class="pub-title">Analog quantum simulation of chemical dynamics</span>
+  <span class="pub-authors">Ryan J. MacDonell, Claire E. Dickerson, Clare J. T. Birch, <strong>Alok Kumar</strong>, Claire L. Edmunds, Michael J. Biercuk, Cornelius Hempel, and Ivan Kassal</span>
+  <span class="pub-links"><a href="https://doi.org/10.1039/d1sc02142g">[Paper]</a> <a href="https://arxiv.org/abs/2012.01852">[arXiv]</a></span>
+</div>
+
+---
+
+## Talks and Posters {#talks}
+
+* **(July 2026)** Poster — Electron Donor-Acceptor Interactions GRC, Rhode Island
+* **(March 2026)** Talk — *Charge Transfer with a Spin*, APS March Meeting, Denver, CO
+* **(August 2025)** Poster — ACS Fall Meeting, Washington, DC
+* **(July 2024)** Poster — Electron Donor-Acceptor Interactions GRC, Rhode Island
+
+<!-- --- -->
+
