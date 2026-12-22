@@ -27,7 +27,7 @@ redirect_from:
 
 <div id="about"></div>
 
-I am a final-year Ph.D. candidate in theoretical and computational chemistry at the **University of Pennsylvania**. Previously, I received my undergraduate degree from the **Indian Institute of Technology Bombay (IIT Bombay)**.
+I am a final-year Ph.D. candidate in theoretical and computational chemistry at the **University of Pennsylvania** (advised by [Joe Subotnik](https://subotnikgroup.chemistry.princeton.edu/)). Previously, I received my undergraduate degree from the **Indian Institute of Technology Bombay (IIT Bombay)**.
 
 My research focuses on developing electronic-structure theory and dynamics for excited-state processes including charge transfer and photochemistry. Specifically, I am interested in:
 
