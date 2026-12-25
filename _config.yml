@@ -190,6 +190,7 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - NOTES.md
   - tmp
   - vendor
 keep_files:
