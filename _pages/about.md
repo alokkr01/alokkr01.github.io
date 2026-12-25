@@ -29,11 +29,11 @@ redirect_from:
 
 I am a final-year Ph.D. candidate in theoretical and computational chemistry at the **University of Pennsylvania** (advised by [Joe Subotnik](https://subotnikgroup.chemistry.princeton.edu/)). Previously, I received my undergraduate degree from the **Indian Institute of Technology Bombay (IIT Bombay)**.
 
-My research focuses on developing electronic-structure theory and dynamics for excited-state processes including charge transfer and photochemistry. Specifically, I am interested in:
+My research focuses on developing electronic structure theory and dynamics for excited-state processes including charge transfer and photochemistry. Specifically, I am interested in:
 
 * **Beyond Born–Oppenheimer Approximation:** Modeling coupled electron, nuclear, and spin dynamics from first principles in regimes where standard approximations break down.
 * **Quantum Simulation & Information:** Using analog/digital quantum simulators and quantum information metrics to identify where quantum computing can outperform classical chemistry methods.
-* **Physically Grounded AI for Discovery:** Bridging first-principles quantum theory and machine learning by embedding fundamental symmetries, conservation laws, and physical diagnostics so models remain trustworthy in complex chemical regimes.
+* **Physically Grounded AI for Discovery:** Bridging ab initio quantum theory and machine learning by embedding fundamental symmetries, conservation laws, and physical diagnostics so that models remain trustworthy in complex chemical regimes.
 
 Feel free to reach out via [email](mailto:{{ site.author.email }}) if you are interested in my research or would like to chat.
 
@@ -41,11 +41,11 @@ Feel free to reach out via [email](mailto:{{ site.author.email }}) if you are in
 
 ## News {#news}
 
-* **(September 2026)** Thesis defense: ''Charge Transfer With a Spin''
+* **(September 2026)** Thesis defense: *Charge Transfer With a Spin*
 * **(September 2026)** Two papers accepted in The Journal of Physical Chemistry
 * **(July 2026)** Poster at Electron Donor Acceptor Interactions GRC in Rhode Island
 * **(June 2026)** Joined as Quantum Applications Intern at QuEra Computing, Boston
-* **(March 2026)** Talk at APS March in Colorado, Denver
+* **(March 2026)** Talk at APS March Meeting in Denver, Colorado
 
 ---
 
